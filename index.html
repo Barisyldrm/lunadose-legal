@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vela: GLP-1 Shot &amp; Weight Tracker — Legal</title>
+  <style>
+    :root {
+      --teal-dark: #073A3B;
+      --teal-primary: #0B5D5D;
+      --teal-accent: #14B8A6;
+      --bg: #F6FAFA;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: rgba(11, 93, 93, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .container {
+      max-width: 640px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 44px 36px;
+      box-shadow: 0 18px 44px rgba(7, 58, 59, 0.07);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #E6F5F3;
+      color: var(--teal-primary);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 30px;
+      color: var(--teal-dark);
+      letter-spacing: -0.6px;
+      margin-bottom: 10px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 28px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    a.btn-primary {
+      background: var(--teal-primary);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(11, 93, 93, 0.2);
+    }
+    a.btn-secondary {
+      background: #E6F5F3;
+      color: var(--teal-dark);
+      border: 1px solid var(--border);
+    }
+    a.btn:hover { transform: translateY(-1px); }
+    .footer {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .footer a { color: var(--teal-primary); font-weight: 600; text-decoration: none; }
+    @media (max-width: 520px) {
+      .links { grid-template-columns: 1fr; }
+      .container { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">Vela &bull; Legal &amp; Privacy</div>
+    <h1>Vela: GLP-1 Shot &amp; Weight Tracker</h1>
+    <p>100% private, offline-first personal GLP-1 routine and wellness tracker. Review our Privacy Policy and Terms of Service below.</p>
+    <div class="links">
+      <a class="btn btn-primary" href="./privacy.html">Privacy Policy</a>
+      <a class="btn btn-secondary" href="./terms.html">Terms of Service</a>
+    </div>
+    <div class="footer">
+      Support &amp; Legal Inquiries: <a href="mailto:lunavor.app@gmail.com">lunavor.app@gmail.com</a>
+    </div>
+  </main>
+</body>
+</html>
